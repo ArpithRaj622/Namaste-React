@@ -1,0 +1,39 @@
+{
+  "name": "igniting-our-app",
+  "version": "1.0.0",
+  "description": "This is Namaste React Episode-02 : Igniting our App",
+  "keywords": [
+    "react",
+    "namaste"
+  ],
+  "homepage": "https://github.com/ArpithRaj622/Namaste-React#readme",
+  "bugs": {
+    "url": "https://github.com/ArpithRaj622/Namaste-React/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ArpithRaj622/Namaste-React.git"
+  },
+  "license": "ISC",
+  "author": "Arpith Raj",
+  "type": "commonjs",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  },
+  "allowScripts": {
+    "lmdb@2.8.5": true,
+    "msgpackr-extract@3.0.7": true,
+    "@parcel/watcher@2.6.0": true,
+    "@swc/core@1.16.22": true
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "browserslist": [
+    "last 2 versions"
+  ]
+}
